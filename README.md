@@ -7,3 +7,5 @@ and I'll use this repo to build a test app.
 - **Lesson 1:** Git is the version control tool; GitHub hosts it and adds collaboration.
 - **Lesson 2:** Every change goes branch → pull request → review → merge.
 - **Lesson 3:** A ruleset turns "always use a PR" from a policy into an enforced control.
+- **Lesson 4 (2026-12-17):** CODEOWNERS routes reviews; it doesn't grant or restrict access.
+- **Lesson 5 (2026-12-17):** .gitignore can't untrack a committed file. Rotate any leaked secret.
